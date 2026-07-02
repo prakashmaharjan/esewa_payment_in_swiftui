@@ -1,0 +1,43 @@
+gitignore## --- Xcode Build Artifacts ---
+build/
+DerivedData/
+
+## --- Personal User Data & Layout States ---
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+
+## --- Xcode Scheme & Project States ---
+*.xccheckout
+*.xcscmblueprint
+.foo
+
+## --- Swift Package Manager (SPM) ---
+# Ignore the built artifacts, but KEEP your Package.resolved so your team uses identical dependency versions.
+.build/
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.swiftpm/xcode/xcuserdata/
+
+## --- CocoaPods (If applicable) ---
+# Ignore the local Pods directory. Commit your Podfile and Podfile.lock.
+Pods/
+
+## --- Carthage (If applicable) ---
+Carthage/Build/
+
+## --- Security & Configurations ---
+# Ignore secret-bearing configuration files. Always use keys via environment arrays or custom xcconfigs.
+*.xcconfig
+Secrets.swift
+
+## --- macOS System Files ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.Trashes

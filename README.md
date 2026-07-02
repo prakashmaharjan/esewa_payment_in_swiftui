@@ -19,12 +19,10 @@ This project shows how to:
 
 ## Screenshots
 
-> Add your screenshots here.
-
 | Cart | Payment |
 |------|---------|
 
-| ![](screenshots/Screenshot.png) |
+| ![](screenshots/cart.png) | ![](screenshots/payment.png) |
 
 ---
 
